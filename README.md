@@ -1,2 +1,5 @@
 # Zava-security
-[FlowLens Demo] Security scanning and compliance — Team: Security, Group: Infrastructure
+
+Security scanning and compliance
+
+Update 1 by James Chen
