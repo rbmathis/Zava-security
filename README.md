@@ -2,4 +2,4 @@
 
 Security scanning and compliance
 
-Update 7 by Priya Sharma
+Update 8 by David Kim
